@@ -37,6 +37,13 @@ group. The export does not establish a separate cause for those reports.
 
 <QueueTimeline ticket={4471} />
 
+## Engineering resolution
+
+Engineering closed #4471 on 5 October. The shared parser fix handles
+day-first input for EU locales ([issue #1](https://github.com/lukasikgrzegorz/mega-s01e03-what-it-shows/issues/1)).
+The booking v3 hint was marked won't fix because the form was retired
+([issue #2](https://github.com/lukasikgrzegorz/mega-s01e03-what-it-shows/issues/2)).
+
 For new reports, check the tenant locale and form version, then establish
 whether the reporter followed a displayed format or supplied a date that
 the shared parser read in the wrong order. Send those reports to their
